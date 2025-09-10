@@ -8,6 +8,16 @@
 # testing
 /coverage
 
+# dependencies
+node_modules
+
+# environment files
+.env
+backend/.env
+
+# build
+/build
+
 # production
 /build
 
@@ -17,7 +27,10 @@
 .env.development.local
 .env.test.local
 .env.production.local
+*.env
 
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+product-recommender\backend\.env
+
